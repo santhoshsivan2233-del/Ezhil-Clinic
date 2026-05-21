@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "title": "Ezhil Clinic | Child Health, Vaccination & Skin Care – Coimbatore",
+    "description": "Ezhil Clinic, Saibaba Colony, Coimbatore — child vaccination, pediatric care & skin treatments by Dr. M. Selvaraj (M.D. Paed, D.C.H.). Mon–Sat 10:30 AM–1 PM & 5:30–10 PM. Call 09944501180.",
+    "keywords": "Ezhil Clinic, pediatrician Coimbatore, child vaccination Saibaba Colony, skin care clinic Coimbatore, dermatologist, Dr Selvaraj, mole removal, acne treatment, chemical peel Coimbatore"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About Doctor",
+    "gallery": "Gallery",
+    "contact": "Contact"
+  },
+  "cta": {
+    "call": "Call Now",
+    "whatsapp": "WhatsApp",
+    "directions": "Get Directions",
+    "viewServices": "View All Services",
+    "meetDoctor": "Meet the Doctor"
+  },
+  "home": {
+    "heroTitle": "Trusted Care for Your Child & Skin",
+    "heroSubtitle": "Ezhil Clinic — Child Health, Vaccination & Skin Care in Saibaba Colony, Coimbatore",
+    "trust1": "Experienced Pediatric Specialist",
+    "trust2": "Safe Vaccination Storage",
+    "trust3": "Advanced Skin Treatments",
+    "trust4": "Convenient Evening Hours",
+    "servicesTitle": "Our Specialities",
+    "childTitle": "Child Health & Vaccination",
+    "childDesc": "Complete pediatric care, immunization schedules, and growth monitoring for infants and children.",
+    "skinTitle": "Skin & Cosmetic Care",
+    "skinDesc": "Expert dermatology treatments from acne and pigmentation to laser procedures and mole removal.",
+    "hoursTitle": "Clinic Hours",
+    "locationTitle": "Visit Us",
+    "galleryTitle": "Our Clinic",
+    "galleryDesc": "A clean, modern facility designed for your family's comfort and safety."
+  },
+  "services": {
+    "title": "Services",
+    "subtitle": "Comprehensive child health care and advanced skin treatments under one roof.",
+    "childSection": "Child Health & Vaccination",
+    "childIntro": "Dr. M. Selvaraj provides compassionate pediatric care for newborns through adolescence, including scheduled vaccinations stored in certified cold-chain units.",
+    "skinSection": "Skin & Dermatology Treatments",
+    "skinIntro": "Professional skin care using modern techniques for cosmetic and medical dermatology needs."
+  },
+  "about": {
+    "title": "About Dr. M. Selvaraj",
+    "subtitle": "Your family's trusted child specialist in Coimbatore",
+    "bio1": "Dr. M. Selvaraj is a qualified Child Specialist with M.D. (Paed) and D.C.H. credentials, serving families in Saibaba Colony and across Coimbatore for years.",
+    "bio2": "At Ezhil Clinic, he combines evidence-based pediatric practice with attentive, family-centred care — from routine checkups and vaccinations to managing common childhood illnesses.",
+    "bio3": "The clinic also offers a full range of dermatology and skin care services, making it a convenient one-stop centre for child health and skin treatment needs.",
+    "whyTitle": "Why Choose Ezhil Clinic?",
+    "why1": "Qualified pediatric specialist on-site every clinic day",
+    "why2": "Proper vaccine cold storage and hygienic treatment rooms",
+    "why3": "Wide range of skin procedures under medical supervision",
+    "why4": "Easy access in Saibaba Colony with evening hours"
+  },
+  "gallery": {
+    "title": "Clinic Gallery",
+    "subtitle": "Take a look at our clean, well-equipped facility."
+  },
+  "contact": {
+    "title": "Contact & Location",
+    "subtitle": "We are here to help. Reach us by phone, WhatsApp, or visit the clinic.",
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address",
+    "hours": "Opening Hours",
+    "map": "Find Us on Google Maps"
+  },
+  "footer": {
+    "tagline": "Child Health · Vaccination · Skin Care",
+    "rights": "All rights reserved.",
+    "closed": "Closed on Sundays"
+  }
+}

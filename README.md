@@ -1,36 +1,38 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Ezhil Clinic Website
 
-## Getting Started
+Bilingual (English + Tamil) website for **Ezhil Clinic** — Child Health, Vaccination & Skin Care in Saibaba Colony, Coimbatore.
 
-First, run the development server:
+## Development
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) — redirects to `/en`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Clinic photos
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Photos are optimized WebP + JPEG in `public/images/`. To re-optimize after replacing source files:
 
-## Learn More
+```bash
+npm run optimize-images
+```
 
-To learn more about Next.js, take a look at the following resources:
+## SEO & going live
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. Update `siteUrl` in `src/config/clinic.ts` to your real domain.
+2. Deploy to [Vercel](https://vercel.com) (import this Git repo).
+3. Add your domain in Vercel → Settings → Domains.
+4. Register [Google Business Profile](https://business.google.com) with the same address, phone, and hours.
+5. Submit sitemap: `https://yourdomain.com/sitemap.xml` in Google Search Console.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+SEO is built in (meta tags, Open Graph, JSON-LD, sitemap, bilingual URLs, local keywords). Ranking #1 takes time and depends on reviews, backlinks, and Google Business — not guaranteed by the site alone.
 
-## Deploy on Vercel
+## Pages
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `/en` / `/ta` — Home
+- `/en/services` — All services
+- `/en/about` — Dr. M. Selvaraj
+- `/en/gallery` — Clinic photos
+- `/en/contact` — Contact & map
